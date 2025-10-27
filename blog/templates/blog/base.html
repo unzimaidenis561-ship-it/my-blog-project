@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Personal Blog</title>
+  
+</head>
+<body>
+  <header>
+    <h1>My Personal Blog</h1>
+    <nav>
+      <a href="/">Home</a> |
+      <a href="/show_all/">Show All</a> |
+      <a href="/about/">About</a>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+    {% block content %}
+    {% endblock %}
+  </main>
+
+  <footer>
+    <hr>
+    <p>&copy; 2025 My Blog Project</p>
+  </footer>
+</body>
+</html>

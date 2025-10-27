@@ -1,0 +1,18 @@
+{% extends 'blog/base.html' %}
+
+{% block content %}
+<h2>All Blogs</h2>
+
+<ul>
+  {% for blog in blogs %}
+    <li>{{ blog }}</li>
+  {% endfor %}
+</ul>
+
+<h2>All Images</h2>
+<div>
+  {% for img in images %}
+    <img src="{{ img }}" alt="Blog image" width="200" style="margin: 5px;">
+  {% endfor %}
+</div>
+{% endblock %}
